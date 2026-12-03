@@ -302,7 +302,7 @@ def pie(archivo):
 COTIZADOR_JS = '''
 <script>
 /* El cotizador no manda nada a ningún servidor: arma un texto y lo abre en
-   WhatsApp. Para una cocina de tres personas sin CRM, el chat ES el CRM, y
+   WhatsApp. Para una cocina de dos personas sin CRM, el chat ES el CRM, y
    así el sitio sigue siendo estático y gratis de alojar. */
 (function(){
   var TEL='%s', el={evento:'',personas:'',ciudad:''};
